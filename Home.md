@@ -1,6 +1,6 @@
 [Home](Home) | [Hardware Specifications](Hardware-Spec) | [Software Packages](Software-Packages) | [Api-DOCS](Api-DOCS) 
 
-<p align="center"> <img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/GOPR2207.gif" alt="MeCO GIF" width="640" height="360"> </p>
+<p align="center"> <img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/GOPR2207.gif" alt="MeCO GIF" width="640" height="360"> </p>
 
 ## Introduction
 
