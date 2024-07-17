@@ -12,7 +12,7 @@ MeCO has 4 main components when it comes to its electronics package. We have the
 # Component Schematic Diagram
 
 <p align="center">
-  <img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/SystemDiagramLabeled.png" width="100%"]>
+  <img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/SystemDiagramLabeled.png" width="100%"]>
   <br>
   <em>Electronic Connections Architecture</em>
 </p>
@@ -21,7 +21,7 @@ MeCO has 4 main components when it comes to its electronics package. We have the
 
 ## MeCO Wiring Diagram
 <p align="center">
-  <img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/SystemDiagramWide.png" width="100%"]>
+  <img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/SystemDiagramWide.png" width="100%"]>
   <br>
   <em>Electronic Connections Implementation on MeCO</em>
 </p>
@@ -32,7 +32,7 @@ MeCO has 4 main components when it comes to its electronics package. We have the
 
 MeCO's electronics are powered by two voltage distribution systems: a 16V system from 4s LiPo batteries for high-power components like motors, and a 5V system using step-down converters for low-power electronics and sensors. Each side tube contains two 4s LiPo batteries, providing 385 Wh of total power capacity. A custom magnetic switch in the center tube controls the side tube power relays, allowing power cycling while maintaining waterproofing. The center tube also houses a 5V buck converter for the microcontrollers and other low-voltage systems.
 
-[<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/battery.jpg" width="350"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/battery.jpg) | [<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/fuse-block.jpg" width="350"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/fuse-block.jpg) | [<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/relay.jpg" width="350"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/relay.jpg) | [<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/buck-converter.jpg" width="350"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/buck-converter.jpg) | [<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/5V-PDB.jpg" width="350"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/5V-PDB.jpg)
+[<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/battery.jpg" width="350"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/battery.jpg) | [<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/fuse-block.jpg" width="350"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/fuse-block.jpg) | [<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/relay.jpg" width="350"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/relay.jpg) | [<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/buck-converter.jpg" width="350"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/buck-converter.jpg) | [<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/5V-PDB.jpg" width="350"/>](https://github.com/MeCO-AUV/MeCO-Documentation/MeCo-Docs/blob/main/images/5V-PDB.jpg)
 :--:|:--:|:--:|:--:|:--:
 16V Batteries | Fuse Block | Relay | Buck Converter | 5V Power Distribution 
 
@@ -43,7 +43,7 @@ MeCO's electronics are powered by two voltage distribution systems: a 16V system
 
 The main computing system in MeCO is an NVIDIA Jetson Orin NX1. Motor, display, and sensor communications are off-loaded to four Teensy 4.1 microcontrollers. Two Ethernet switches serve as the central communication hub in the network system, connecting the Jetson, Control Teensy, Display Teensy, external tether, and port/starboard tube microcontrollers.
 
-[<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/orin.jpeg" width="350"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/orin.jpeg) | [<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/teensy-41.jpg" width="350"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/teensy-41.jpg) | [<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/ethernet-switch.jpg" width="400"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/ethernet-swtich.jpg) 
+[<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/orin.jpeg" width="350"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/orin.jpeg) | [<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/teensy-41.jpg" width="350"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/teensy-41.jpg) | [<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/ethernet-switch.jpg" width="400"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/ethernet-swtich.jpg) 
 :--:|:--:|:--:
 Jetson Orin | Teensy 4.1  | Ethernet Switch 
 
@@ -53,7 +53,7 @@ MeCO's vision system consists of the ZEDMini (ZED-M) Stereo Camera, with a 65 mm
 
 <div align="center">
 
-[<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/meco-electronics-zed.png" width="600"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/meco-electronics-zed.png) | [<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/zed-cam.png" width="350"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/zed-cam.png) 
+[<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/meco-electronics-zed.png" width="600"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/meco-electronics-zed.png) | [<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/zed-cam.png" width="350"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/zed-cam.png) 
 :--:|:--:
 Zed Mini Placement | Zed Mini
 
