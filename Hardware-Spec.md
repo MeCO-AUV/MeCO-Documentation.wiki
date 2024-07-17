@@ -1,7 +1,7 @@
 [Home](Home) | [Hardware Specifications](Hardware-Spec) | [Software Packages](Software-Packages) | [Api-DOCS](Api-DOCS) 
 
 <p align="center">
-  <img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/meco-hardware.png" width="100%"]>
+  <img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/meco-hardware.png" width="100%"]>
   <br>
   <em>MeCO: Key Features</em>
 </p>
@@ -28,7 +28,7 @@ The frame of MeCO is designed to securely hold the tubes and thrusters together 
   - U-shaped bracket attached to Picatinny rails
   - Adjustable position along the rails to accommodate changes in the center of gravity
 
-[<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/frame-front.png" width="200"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/frame-front.png) | [<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/frame-side.png" width="230"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/frame-side.png) | [<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/frame-rear.png" width="200"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/frame-rear.png) | [<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/frame-top.png" width="180"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/frame-top.png) | [<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/frame-bottom.png" width="200"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/frame-bottom.png)
+[<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/frame-front.png" width="200"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/frame-front.png) | [<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/frame-side.png" width="230"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/frame-side.png) | [<img src="https://github.com/MeCO-AUV/MeCO-Documentation/MeCo-Docs/blob/main/images/frame-rear.png" width="200"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/frame-rear.png) | [<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/frame-top.png" width="180"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/frame-top.png) | [<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/frame-bottom.png" width="200"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/frame-bottom.png)
 :--:|:--:|:--:|:--:|:--:
 Front | Side | Rear | Top | Bottom
 
@@ -43,7 +43,7 @@ MeCO's thruster configuration consists of 5 thrusters strategically placed to co
    - 1 thruster for pitch control
    - 2 angled thrusters for heave, sway, and roll control
 
-[<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/thruster-front.png" width="400"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/thruster-front.png) | [<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/thruster-side.png" width="420"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/thruster-side.png) | [<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/thruster-top.png" width="300"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/thruster-top.png) 
+[<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/thruster-front.png" width="400"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/thruster-front.png) | [<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/thruster-side.png" width="420"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/thruster-side.png) | [<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/thruster-top.png" width="300"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/thruster-top.png) 
 :--:|:--:|:--:
 Front | Side | Top 
 
@@ -56,7 +56,7 @@ MeCO's final design features a large 6.5" diameter central tube and two 4.5" sid
   - Material: Clear Cast Acrylic
   - Length: 300 mm
 
-[<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/6inch-tubes.png" width="100%"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/6inch-tubes.png)
+[<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/6inch-tubes.png" width="100%"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/6inch-tubes.png)
 :--:
 Main Tube
 
@@ -65,6 +65,6 @@ Main Tube
   - Material: Clear Cast Acrylic
   - Length: 300 mm
 
-[<img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/4inch-tubes.png" width="100%"/>](https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/4inch-tubes.png)
+[<[img src="https://github.umn.edu/MUKHE100/MeCo-Docs](https://github.com/MeCO-AUV/MeCO-Documentation)/blob/main/images/4inch-tubes.png" width="100%"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/4inch-tubes.png)
 :--:
 Side Tubes
