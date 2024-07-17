@@ -2,7 +2,7 @@
 
 | LoCO | MeCO |
 |:-------------------------:|:-------------------------:|
-| <img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/loco.png" width="600"> | <img src="https://github.umn.edu/MUKHE100/MeCo-Docs/blob/main/images/BackView.PNG" width="575"> |
+| <img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/loco.png" width="600"> | <img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/BackView.PNG" width="575"> |
 
 ### Key Design Changes from LoCO:
 - MeCO's final design has one large 6.5" diameter central tube and two 4.5" side tubes arranged in a triangle, compared to LoCO's double-tube design. This configuration provides 96% more internal volume than LoCO. 
