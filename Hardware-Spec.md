@@ -65,6 +65,6 @@ Main Tube
   - Material: Clear Cast Acrylic
   - Length: 300 mm
 
-[<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/4inch-tubes.png" width="100%"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/6inch-tubes.png)
+[<img src="https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/4inch-tubes.png" width="100%"/>](https://github.com/MeCO-AUV/MeCO-Documentation/blob/main/images/4inch-tubes.png)
 :--:
 Side Tubes
