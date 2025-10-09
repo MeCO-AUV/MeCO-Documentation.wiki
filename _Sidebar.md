@@ -4,7 +4,7 @@
 * [Software Quickstart Guide](Quickstart-Guide)
 * [Water Ready Guide](Water-Ready)
 ### Hardware
-* [Parts List](https://docs.google.com/spreadsheets/d/1vSjESGU06mNw-xjbYUVoaCG3MEE672dG2kNU1XdxTZQ/edit?gid=2133700869#gid=2133700869)
+* [Parts List](https://docs.google.com/spreadsheets/d/1vSjESGU06mNw-xjbYUVoaCG3MEE672dG2kNU1XdxTZQ/edit?usp=drive_link)
 * [Hardware Specifications](Hardware-Spec)
   * [Fabrication Guide](Fabricating-Structures)
   * [Internal Electronics](Electronics)
