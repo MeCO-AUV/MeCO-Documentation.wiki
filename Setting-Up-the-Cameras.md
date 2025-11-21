@@ -1,0 +1,1 @@
+MeCO uses the Stereolabs Zed Mini Camera. The Zed camera is a dual lens stereocamera that provides 1920x1080p footage at 30 fps, making it ideal for MeCO's use cases. Since the camera is connected to the Orin via USB, you will need to install the Zed SDK and ROS wrappers required for interfacing the camera with the ROS 2 workspace. 
