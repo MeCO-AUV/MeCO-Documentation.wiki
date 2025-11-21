@@ -13,7 +13,7 @@ As MeCO builds upon the foundation laid by LoCO, we invite you to explore the ne
 ## Getting Started
 * [A Note On Names](A-Note-On-Names)
 * [License information](License-Information)
-* [Software Quickstart Guide](Quickstart-Guide)
+* [Software Guide](Getting-Started)
 * [Water Ready Guide](Water-Ready)
 
 ## Assembly Instructions
