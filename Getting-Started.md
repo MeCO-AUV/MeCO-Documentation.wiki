@@ -10,7 +10,7 @@ Get started with programming your MeCO Robot. The MeCO robot is a field-capable,
 2.  [Setting Up Cameras](Setting-Up-the-Cameras)
 3.  [Setting Up MeCO ROS 2 Workspace](ROS2-Guide)
 
-
+<br>
 ## Understanding the MeCO Architecture
 
 The MeCO system uses a distributed computing model that separates high-level intelligence from low-level control. The Jetson Orin NX handles computationally intensive tasks like computer vision and path planning, while the Teensy microcontrollers handle time-critical sensor readings and thruster commands with deterministic timing. Communication between these layers happens through micro-ROS, which extends the ROS 2 ecosystem to microcontroller-class devices.
