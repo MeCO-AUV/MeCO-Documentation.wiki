@@ -10,7 +10,6 @@ Get started with programming your MeCO Robot. The MeCO robot is a field-capable,
 2.  [Setting Up Cameras](Setting-Up-the-Cameras)
 3.  [Setting Up MeCO ROS 2 Workspace](ROS2-Guide)
 
-<br>
 
 ## Understanding the MeCO Architecture
 
