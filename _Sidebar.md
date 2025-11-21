@@ -10,3 +10,8 @@
   * [Internal Electronics](Electronics)
   * [Internal Structures](Internal-Structures)
   * [MeCO CAD Model](https://cad.onshape.com/documents/742166f41e59daeed972773d/w/23940b45e15484ded7777def/e/4b977848e4412c37d71a9b6e)
+### Software
+* [Getting Started](Getting-Started)
+  * [Installation Guide](Installing-Ubuntu-on-the-Jetson)
+  * [Setting Up Cameras](Setting-Up-the-Cameras)
+  * [Setting Up MeCO ROS 2 Workspace](ROS2-Guide)
