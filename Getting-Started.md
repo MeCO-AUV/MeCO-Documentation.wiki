@@ -17,15 +17,13 @@ The MeCO system uses a distributed computing model that separates high-level int
 
 At the heart of the system sits the Jetson Orin NX, running Ubuntu 22.04 and ROS 2 Humble. The Jetson directly interfaces with two USB devices: a Zed Mini stereo camera for vision and depth perception, and a SIREN transducer for acoustic communication. These sensors connect directly because they require high bandwidth and benefit from the Jetson's processing power.
 
-<br>
-
-
-
 <p align="center">
   <img src="https://github.com/MeCO-AUV/.github/blob/main/profile/images/architecture.png" alt="Communication Pipeline" width="1200">
   <br>
   <em>Figure 1: Communication pipeline architecture.</em>
 </p>
+
+<br>
 
 The diagram above illustrates how data flows through the MeCO system. The Jetson Orin NX serves as the central hub, running the micro-ROS agent that bridges standard ROS 2 and the micro-ROS nodes on the Teensys. The Ethernet switch provides a star topology, allowing each Teensy to communicate independently with the Jetson.
 
