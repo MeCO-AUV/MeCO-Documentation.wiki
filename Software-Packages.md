@@ -1,6 +1,6 @@
 [Home](Home) | [Hardware Specifications](Hardware-Spec) | [Software Packages](Software-Packages) | [Api-DOCS](Api-DOCS) 
 
-This page has a list of packages used in LoCO, both required and optional. For each of these packages, the provided link will go to their documentation (typically just the main GitHub page with the README). If you haven't set up your machine, with the relevant dependencies, to write code on MeCO, we recommend following the [Quickstart Guide](https://github.com/MeCO-AUV/MeCO-Documentation/wiki/Quickstart-Guide) before you add modules to the robot.
+This page has a list of packages used in LoCO, both required and optional. For each of these packages, the provided link will go to their documentation (typically just the main GitHub page with the README). If you haven't set up your machine, with the relevant dependencies, to write code on MeCO, we recommend following the [Software Guide](Getting-Started) before you add modules to the robot.
 
 ## Repo List
 
