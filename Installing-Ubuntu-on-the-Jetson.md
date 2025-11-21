@@ -6,6 +6,8 @@ This document will serve as a guide on how to install the latest Ubuntu image (2
 
 <br>
 
+### Steps:
+
 - [Recovery Mode](#step-1-put-the-jetson-in-recovery-mode)
 - [Bootloader Setup](#step-2-prepare-the-linux-for-tegra-bootloader)
 - [Ubuntu Image](#step-3-download-latest-ubuntu-image)
