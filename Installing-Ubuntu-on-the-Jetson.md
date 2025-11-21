@@ -8,11 +8,11 @@ This document will serve as a guide on how to install the latest Ubuntu image (2
 
 ### Steps:
 
-- [Recovery Mode](#step-1-put-the-jetson-in-recovery-mode)
-- [Bootloader Setup](#step-2-prepare-the-linux-for-tegra-bootloader)
-- [Ubuntu Image](#step-3-download-latest-ubuntu-image)
-- [NVIDIA Drivers](#step-4-install-cuda-drivers-and-nvidia-software)
-- [Desktop Install](#step-5-run-ubuntu-on-the-orin-nx)
+1. [Recovery Mode](#step-1-put-the-jetson-in-recovery-mode)
+2. [Bootloader Setup](#step-2-prepare-the-linux-for-tegra-bootloader)
+3. [Ubuntu Image](#step-3-download-latest-ubuntu-image)
+4. [NVIDIA Drivers](#step-4-install-cuda-drivers-and-nvidia-software)
+5. [Desktop Install](#step-5-run-ubuntu-on-the-orin-nx)
 
 <br>
 
