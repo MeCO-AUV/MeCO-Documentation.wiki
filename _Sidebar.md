@@ -1,7 +1,6 @@
 ### Basic Info
 * [A Note On Names](A-Note-On-Names)
 * [License information](License-Information)
-* [Software Quickstart Guide](Quickstart-Guide)
 * [Water Ready Guide](Water-Ready)
 ### Hardware
 * [Parts List](https://docs.google.com/spreadsheets/d/1vSjESGU06mNw-xjbYUVoaCG3MEE672dG2kNU1XdxTZQ/edit?usp=drive_link)
