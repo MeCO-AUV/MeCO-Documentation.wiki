@@ -1,7 +1,7 @@
 
 [Home](Home) | [Hardware Specifications](Hardware-Spec) | [Software Packages](Software-Packages) | [Api-DOCS](Api-DOCS) 
 
-Get started with programming your MeCO Robot. The MeCO robot is a field-capable, open-source autonomous underwater vehicle designed for companion robotics and research applications. The system currently uses an NVIDIA Jetson Orin NX devkit as its main computing platform. Ubuntu 22.04 is the latest available release on this class of Jetson devices. On the MeCO robot, the Jetson runs all of the high-level computing tasks, from vision processing and navigation to decision-making and system coordination. The Teensy 4.1 microcontroller interfaces with low-level electronics, including the OLED screens, sensors, and thrusters. The Jetson uses ROS 2 Humble and MicroROS to communicate with the Teensys, creating a distributed system that combines computational power with real-time reliability.
+Get started with programming your MeCO Robot. The system currently uses an NVIDIA Jetson Orin NX devkit as its main computing platform. Ubuntu 22.04 is the latest available release on this class of Jetson devices. On the MeCO robot, the Jetson runs all of the high-level computing tasks, from vision processing and navigation to decision-making and system coordination. The Teensy 4.1 microcontroller interfaces with low-level electronics, including the OLED screens, sensors, and thrusters. The Jetson uses ROS 2 Humble and MicroROS to communicate with the Teensys, creating a distributed system that combines computational power with real-time reliability.
 
 
 ### Quick Links:
